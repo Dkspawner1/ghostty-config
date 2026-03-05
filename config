@@ -1,0 +1,47 @@
+# ======================
+# Font
+# ======================
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 12
+font-feature = +liga
+font-feature = +calt
+
+# ======================
+# Theme
+# ======================
+theme = Catppuccin Mocha
+
+# ======================
+# Window
+# ======================
+window-padding-x = 8
+window-padding-y = 8
+window-padding-balance = true
+window-decoration = false
+window-step-resize = true
+background-opacity = 0.8
+background-blur = 10
+
+# ======================
+# Cursor
+# ======================
+cursor-style = bar
+cursor-style-blink = true
+
+# ======================
+# Terminal
+# ======================
+scrollback-limit = 10000
+copy-on-select = true
+resize-overlay = never
+
+# ======================
+# Performance
+# ======================
+gtk-single-instance = desktop
+
+# ======================
+# Shell Integration
+# ======================
+shell-integration-features = cursor,sudo,title
+
